@@ -1,0 +1,81 @@
+
+   main { 
+    max-width: 800px;
+    margin: auto;
+}
+   
+    body { 
+        font-family: Arial, Helvetica, sans-serif; 
+        font-size: 17px;   
+        color: rgb(165, 69, 117);
+        background-color: rgb(255, 250, 251);
+}
+    
+    h1 { 
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 55px;
+        font-weight: 1000;
+        color: rgb(255, 250, 251);
+        background-color: rgb(66, 128, 46);
+        padding: 20px;
+}
+
+    h2 {
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 22px;
+        color: rgb(66, 128, 46);
+        margin-bottom: 1em;
+        padding-bottom: 1em;
+        border-bottom: solid;
+}
+
+    h3 { 
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 26px;
+        font-weight: bolder;
+        color: rgb(66, 128, 46);
+        text-decoration: underline;
+        text-decoration-style: wavy;
+        text-decoration-thickness: 2px;
+        text-decoration-color: rgb(223, 124, 179);
+}
+
+    h4 { 
+        font-family: "Josefin Sans", sans-serif;
+        font-size: 20px;
+        color: rgb(246, 250, 245);
+        background-color: rgb(116, 179, 95);
+        width: 240px;
+        padding: 8px;
+        border-radius: 8px;
+}
+
+    ul { 
+        font-family: "Josefin Sans", sans-serif;
+        font-size: large;
+        font-weight: 600;
+        background-color:rgb(223, 124, 179) ;
+        width: 250px;
+        padding-block: 13px;
+        border-radius: 10px;
+        color: rgb(255, 247, 252);
+}
+
+    a:link {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(29, 101, 5);
+}
+
+    a:visited {
+        color: rgb(128, 73, 180);
+}
+
+.emphasisfirstp {
+    color: rgb(162, 29, 102);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.fancy {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
